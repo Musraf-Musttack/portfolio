@@ -182,7 +182,7 @@ document.addEventListener('DOMContentLoaded', function() {
   email: "musrafmusttack1399@gmail.com",
   phone: "+91 63819 72889",
   linkedin: "https://www.linkedin.com/in/musraf-musttack-630997289",
-  experience: "3 years",
+  experience: "4.4 years",
   skills: [
     "AutoCAD", "Revit", "SketchUp", "Civil 3D", "V-Ray",
     "MS Word", "MS Excel", "MS PowerPoint",
